@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -21,7 +22,9 @@
         <div class="giftLid"><div class="bow"><i></i><i></i><b></b></div></div>
         <div class="giftBody"><span></span></div>
       </div>
-      <div class="giftSpark a">✦</div><div class="giftSpark b">✧</div><div class="giftSpark c">✦</div>
+      <div class="giftSpark a">✦</div>
+      <div class="giftSpark b">✧</div>
+      <div class="giftSpark c">✦</div>
     </div>
     <div id="giftReveal" class="giftReveal hidden" aria-live="polite">
       <div class="giftRevealTitle">Surprise, Nikita! 💖</div>
@@ -38,7 +41,10 @@
   <div class="lockIcon">🔐</div>
   <h2>Something is locked…</h2>
   <p>Enter the secret password to continue</p>
-  <div class="passBox"><input id="password" type="password" placeholder="Enter password"><button onclick="checkPassword()">Unlock</button></div>
+  <div class="passBox">
+    <input id="password" type="password" placeholder="Enter password">
+    <button onclick="checkPassword()">Unlock</button>
+  </div>
   <p id="passMsg" class="msg"></p>
  </div>
 </section>
@@ -49,18 +55,22 @@
   <h1>Happy Birthday<br>Nikita 🎂</h1>
   <h3>The World Has Been Better Since ❤️</h3>
   <div class="counter">
-   <div><b id="yearsCount">22</b><small>YEARS</small></div><div><b id="daysCount">—</b><small>DAYS</small></div>
-   <div><b id="hoursCount">—</b><small>HOURS</small></div><div><b id="minutesCount">—</b><small>MINUTES</small></div>
+   <div><b id="yearsCount">22</b><small>YEARS</small></div>
+   <div><b id="daysCount">—</b><small>DAYS</small></div>
+   <div><b id="hoursCount">—</b><small>HOURS</small></div>
+   <div><b id="minutesCount">—</b><small>MINUTES</small></div>
   </div>
   <div class="cake">
-    <div class="sideCandle sc1"><i></i></div><div class="sideCandle sc2"><i></i></div>
+    <div class="sideCandle sc1"><i></i></div>
+    <div class="sideCandle sc2"><i></i></div>
     <div class="numberCandle n2" onclick="blowCandle()">2<div class="flame"></div></div>
     <div class="numberCandle n1" onclick="blowCandle()">2<div class="flame"></div></div>
-    <div class="tier top"></div><div class="tier bottom"></div>
+    <div class="tier top"></div>
+    <div class="tier bottom"></div>
   </div>
   <button class="btn" id="blowBtn" onclick="startMic()">🎤 Blow with your breath</button>
   <p id="candleMsg">Or tap a candle if microphone is unavailable 💨</p>
-  <button class="btn hidden" id="cakeNext" onclick="nextPage('p4')">Continue to Memories ✨ ✨</button>
+  <button class="btn hidden" id="cakeNext" onclick="nextPage('p4')">Continue to Memories ✨</button>
  </div>
 </section>
 
@@ -70,7 +80,7 @@
   <h1>Cute Memories 💕</h1>
   <div class="memoryCard" id="memoryCard">
    <div class="memoryPhotoFrame">
-    <img id="memoryImage" src="assets/photos/her1.jpg" alt="Memory photo">
+    <img id="memoryImage" src="her1.jpg" alt="Memory photo">
    </div>
    <div class="caption" id="memoryCaption">A lovely memory ✨</div>
   </div>
@@ -84,7 +94,8 @@
 <!-- 5 BALLOONS -->
 <section class="page" id="p5">
  <div class="center">
-  <h1>Pop the Wishes 🎈</h1><p>Tap each balloon to reveal a little wish</p>
+  <h1>Pop the Wishes 🎈</h1>
+  <p>Tap each balloon to reveal a little wish</p>
   <div class="balloons" id="balloons"></div>
   <div class="wishBox" id="wishBox">Tap a balloon 💫</div>
   <div id="balloonCount">Popped 0/5</div>
@@ -95,7 +106,8 @@
 <!-- 6 PUZZLE -->
 <section class="page" id="p6">
  <div class="center">
-  <h1>Birthday Puzzle 🎂</h1><p>Solve the puzzle to unlock a special message ✨</p>
+  <h1>Birthday Puzzle 🎂</h1>
+  <p>Solve the puzzle to unlock a special message ✨</p>
   <div class="puzzle" id="puzzle"></div>
   <div id="puzzleMsg" class="msg">Arrange her photo correctly 🧩</div>
   <button class="btn hidden" id="puzzleNext" onclick="nextPage('p7')">One Last Surprise ✨</button>
@@ -105,10 +117,14 @@
 <!-- 7 SCRATCH -->
 <section class="page" id="p7">
  <div class="center">
-  <h1>One Last Surprise ✨</h1><p>Scratch the golden card to reveal it</p>
+  <h1>One Last Surprise ✨</h1>
+  <p>Scratch the golden card to reveal it</p>
   <div class="scratch">
-    <img src="assets/photos/bestfriend_scratch.jpg">
-    <div class="scratchRevealText">Some friendships never fade… 💕<br><small>Years may pass, but our friendship will always remain special.</small></div>
+    <img src="bestfriend_scratch.jpg" alt="Friendship memory">
+    <div class="scratchRevealText">
+      Some friendships never fade… 💕<br>
+      <small>Years may pass, but our friendship will always remain special.</small>
+    </div>
     <canvas id="scratchCanvas"></canvas>
   </div>
   <p id="scratchHint">Scratch here 🪙<br><small>drag your finger across the card</small></p>
@@ -121,10 +137,13 @@
  <div class="letterPage">
   <h1>A Letter From Your Friend Sakshi 💌</h1>
   <div class="envelope" id="envelope" onclick="openLetter()">
-    <div class="flap"></div><div class="paperIcon">♥</div>
+    <div class="flap"></div>
+    <div class="paperIcon">♥</div>
   </div>
   <p id="letterHint">Tap to open 💌</p>
-  <div class="letterPaper hidden" id="letterPaper"><div id="letterText"></div></div>
+  <div class="letterPaper hidden" id="letterPaper">
+    <div id="letterText"></div>
+  </div>
   <button class="btn hidden" id="finalNext" onclick="nextPage('p9')">Continue ✨</button>
  </div>
 </section>
