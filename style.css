@@ -73,3 +73,281 @@ p{color:#d6b77f}.eyebrow{color:#e8b96d;font-size:16px}.btn{background:#100711;co
 .showGiftReveal{animation:giftRevealIn .75s cubic-bezier(.18,.9,.25,1.25) both;}
 @keyframes giftRevealIn{from{opacity:0;transform:translateY(18px) scale(.65)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(prefers-reduced-motion:reduce){.giftConfetti,.showGiftReveal,.giftScene.opening .giftBox,.giftScene.opening .giftBody{animation-duration:.01ms!important;}}
+
+
+
+
+
+/* =================================
+   SHRUTI BIRTHDAY WEBSITE
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    -webkit-text-size-adjust: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+button {
+    min-height: 44px;
+}
+
+/* Tablet and mobile */
+@media screen and (max-width: 760px) {
+
+    .topbar {
+        width: 100%;
+        height: auto;
+        min-height: 60px;
+        padding: 12px 15px;
+        gap: 10px;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .hero,
+    .joyful-hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+        padding: 45px 18px 30px;
+        gap: 20px;
+    }
+
+    .joyful-copy {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .joyful-copy h1 {
+        font-size: clamp(38px, 11vw, 58px);
+        line-height: 1.1;
+        letter-spacing: -1px;
+        overflow-wrap: break-word;
+    }
+
+    .joyful-copy .hero-text {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .joyful-art {
+        width: 100%;
+        max-width: 350px;
+        height: 290px;
+        min-height: 290px;
+        margin: auto;
+    }
+
+    .birthday-cake-art {
+        transform: translate(-50%, -42%) scale(.78);
+    }
+
+    .section {
+        width: 100%;
+        padding: 55px 18px;
+    }
+
+    .section h2,
+    h2 {
+        font-size: clamp(30px, 8vw, 42px);
+        overflow-wrap: break-word;
+    }
+
+    /* Countdown */
+    .countdown {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .countdown div {
+        flex: 1;
+        min-width: 0;
+        height: 78px;
+        padding: 5px 2px;
+    }
+
+    .countdown strong {
+        font-size: 23px;
+    }
+
+    .countdown span {
+        font-size: 8px;
+    }
+
+    /* Gallery */
+    .gallery-tabs {
+        width: 100%;
+        gap: 5px;
+    }
+
+    .gallery-tab {
+        flex: 1;
+        padding: 11px 5px;
+        font-size: 11px;
+    }
+
+    .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        width: 100%;
+    }
+
+    .photo-grid figure {
+        min-width: 0;
+        margin: 0;
+        padding: 6px;
+    }
+
+    .photo-grid img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .photo-grid .featured-portrait img {
+        height: 190px;
+        object-fit: contain;
+        background: #241827;
+    }
+
+    .photo-grid figcaption {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Gift section */
+    .mini-gifts {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .mini-gift {
+        width: 100%;
+        min-width: 0;
+        min-height: 110px;
+        padding: 10px;
+    }
+
+    /* Letter */
+    .letter-card {
+        width: 100%;
+        padding: 22px 17px;
+        font-size: 14px;
+        overflow-wrap: anywhere;
+        transform: none;
+    }
+
+    /* Popup */
+    .birthday-modal {
+        padding: 12px;
+    }
+
+    .birthday-modal-card {
+        width: 100%;
+        max-width: 420px;
+        max-height: 85vh;
+        overflow-y: auto;
+        padding: 30px 18px;
+    }
+
+    .birthday-modal-card h3 {
+        font-size: 25px;
+    }
+
+    /* Buttons */
+    .primary-btn,
+    .secondary-btn,
+    .page-next,
+    .gallery-next {
+        max-width: 100%;
+        min-height: 45px;
+        white-space: normal;
+        padding: 12px 18px;
+    }
+
+    .page-next-wrap {
+        padding: 15px 15px 35px;
+    }
+
+    .page-next {
+        width: min(100%, 280px);
+    }
+
+    /* Photo booth */
+    .booth-frame {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 5 / 4;
+    }
+
+    footer {
+        padding: 25px 15px;
+        line-height: 1.8;
+    }
+}
+
+/* Small phones */
+@media screen and (max-width: 380px) {
+
+    .joyful-copy h1 {
+        font-size: 39px;
+    }
+
+    .joyful-art {
+        height: 250px;
+        min-height: 250px;
+    }
+
+    .photo-grid img {
+        height: 145px;
+    }
+
+    .countdown strong {
+        font-size: 20px;
+    }
+
+    .brand {
+        font-size: 16px;
+    }
+}
+
+/* Reduce animations for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
